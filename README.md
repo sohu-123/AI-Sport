@@ -1,4 +1,4 @@
-# Learning to Anticipate: A Conditional Representation Fusion Network for Pre-Stroke Prediction 
+# ConFu: Multimodal Pre-Intervention Anticipation via Conditional Fusion for Badminton Drop Point Prediction
 
 ## Demo Video
 ![Demo GIF](./TrackNetV2_together3-3-good3.gif)
